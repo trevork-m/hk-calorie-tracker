@@ -733,17 +733,20 @@ const HK_PRESETS = [
   { cat: "早餐/輕食", name: "Matcha Latte 走甜 (16oz)", cal: 215, pro: 12, carb: 17, fat: 11 },
   { cat: "早餐/輕食", name: "脫脂奶 Latte / 無糖豆漿", cal: 110, pro: 9, carb: 10, fat: 3 },
   { cat: "早餐/輕食", name: "燕麥片 (50g) + 希臘乳酪", cal: 290, pro: 18, carb: 42, fat: 5 },
-  // 譚仔 / 米線 / 粉麵
-  { cat: "米線/粉麵", name: "譚仔米線底 (1碗正常)", cal: 345, pro: 6, carb: 78, fat: 1 },
-  { cat: "米線/粉麵", name: "譚仔米線底 (少米)", cal: 230, pro: 4, carb: 52, fat: 1 },
-  { cat: "米線/粉麵", name: "譚仔雞肉 + 菜底", cal: 175, pro: 26, carb: 4, fat: 4 },
-  { cat: "米線/粉麵", name: "譚仔酸辣湯底 (唔飲晒湯)", cal: 110, pro: 2, carb: 6, fat: 8 },
-  { cat: "米線/粉麵", name: "譚仔清湯底", cal: 45, pro: 2, carb: 2, fat: 2 },
-  { cat: "米線/粉麵", name: "豆卜 (1份連吸湯)", cal: 155, pro: 6, carb: 2, fat: 12 },
-  { cat: "米線/粉麵", name: "金菇 / 木耳 / 鮮冬菇 (1份)", cal: 25, pro: 2, carb: 5, fat: 0 },
-  { cat: "米線/粉麵", name: "土匪雞翼 (3隻)", cal: 225, pro: 17, carb: 2, fat: 15 },
-  { cat: "米線/粉麵", name: "土匪雞翼 (1隻)", cal: 75, pro: 5.7, carb: 0.7, fat: 5 },
-  { cat: "米線/粉麵", name: "潮州牛展魚蛋河 (走油)", cal: 460, pro: 32, carb: 62, fat: 8 },
+  // 譚仔專區
+  { cat: "譚仔", name: "譚仔米線底 (1碗)", cal: 345, pro: 6, carb: 78, fat: 1 },
+  { cat: "譚仔", name: "譚仔蒟蒻麵底 (1碗)", cal: 25, pro: 0.5, carb: 6, fat: 0 },
+  { cat: "譚仔", name: "譚仔菜底 (轉菜底)", cal: 35, pro: 2, carb: 6, fat: 0.5 },
+  { cat: "譚仔", name: "譚仔清湯底", cal: 45, pro: 2, carb: 2, fat: 2 },
+  { cat: "譚仔", name: "譚仔麻辣湯底 (十小)", cal: 90, pro: 2, carb: 3, fat: 8 },
+  { cat: "譚仔", name: "譚仔酸辣湯底", cal: 110, pro: 2, carb: 6, fat: 8 },
+  { cat: "譚仔", name: "譚仔三倍雞肉 (增量雞肉)", cal: 275, pro: 60, carb: 1, fat: 5.5 },
+  { cat: "譚仔", name: "譚仔雞肉 (正常1份)", cal: 140, pro: 24, carb: 0.5, fat: 3.5 },
+  { cat: "譚仔", name: "豆卜 (1份連吸湯)", cal: 155, pro: 6, carb: 2, fat: 12 },
+  { cat: "譚仔", name: "金菇 / 木耳 / 鮮冬菇 (1份)", cal: 25, pro: 2, carb: 5, fat: 0 },
+  { cat: "譚仔", name: "土匪雞翼 (3隻)", cal: 225, pro: 17, carb: 2, fat: 15 },
+  { cat: "譚仔", name: "土匪雞翼 (1隻)", cal: 75, pro: 5.7, carb: 0.7, fat: 5 },
+  { cat: "譚仔", name: "譚仔低糖綠茶 (1杯)", cal: 50, pro: 0, carb: 12, fat: 0 },
   // 煲仔飯 / 港式晚餐 / 燒味
   { cat: "正餐/煲仔飯", name: "大快活雞胸紅米飯餐 (雞胸+紅米飯+菜, 汁另上)", cal: 480, pro: 42, carb: 66, fat: 6 },
   { cat: "正餐/煲仔飯", name: "窩蛋牛肉煲仔飯 (食2/3飯+少豉油)", cal: 580, pro: 38, carb: 72, fat: 14 },
@@ -760,8 +763,7 @@ const HK_PRESETS = [
   { cat: "高蛋白/配菜", name: "Whey Protein 乳清蛋白 (1勺)", cal: 120, pro: 25, carb: 3, fat: 1.5 },
   { cat: "高蛋白/配菜", name: "蒸水蛋 / 豆腐 (1份)", cal: 140, pro: 13, carb: 3, fat: 8 },
   { cat: "高蛋白/配菜", name: "白飯 (半碗 100g)", cal: 130, pro: 2.6, carb: 28, fat: 0.3 },
-  { cat: "高蛋白/配菜", name: "番薯 / 粟米 (1條中型)", cal: 140, pro: 3, carb: 32, fat: 0.5 },
-  { cat: "高蛋白/配菜", name: "譚仔低糖綠茶 (1杯)", cal: 50, pro: 0, carb: 12, fat: 0 }
+  { cat: "高蛋白/配菜", name: "番薯 / 粟米 (1條中型)", cal: 140, pro: 3, carb: 32, fat: 0.5 }
 ];
 
 const STORAGE_KEY = "hk_calorie_tracker_v1";
