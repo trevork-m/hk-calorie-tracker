@@ -724,16 +724,21 @@
 
 <script>
 const HK_PRESETS = [
-  // 早餐 / 咖啡
+  // 早餐 / 輕食
   { cat: "早餐/輕食", name: "烚蛋 (2隻)", cal: 145, pro: 13, carb: 1, fat: 10 },
   { cat: "早餐/輕食", name: "烚蛋 (1隻)", cal: 72, pro: 6.5, carb: 0.5, fat: 5 },
   { cat: "早餐/輕食", name: "白饅頭 (1個)", cal: 250, pro: 7.5, carb: 50, fat: 1 },
   { cat: "早餐/輕食", name: "Long Black / 美式黑咖啡", cal: 5, pro: 0, carb: 1, fat: 0 },
-  { cat: "早餐/輕食", name: "Matcha Latte 走甜 (12oz)", cal: 165, pro: 9, carb: 13, fat: 8.5 },
-  { cat: "早餐/輕食", name: "Matcha Latte 走甜 (16oz)", cal: 215, pro: 12, carb: 17, fat: 11 },
-  { cat: "早餐/輕食", name: "脫脂奶 Latte / 無糖豆漿", cal: 110, pro: 9, carb: 10, fat: 3 },
   { cat: "早餐/輕食", name: "燕麥片 (50g) + 希臘乳酪", cal: 290, pro: 18, carb: 42, fat: 5 },
   { cat: "早餐/輕食", name: "中型香蕉 (1隻) / 蘋果 (1個)", cal: 95, pro: 1, carb: 24, fat: 0.3 },
+  { cat: "早餐/輕食", name: "大快活鋪天蓋地餐 (2雞柳+豬扒+雞胸腸+溏心蛋)", cal: 535, pro: 60, carb: 8.5, fat: 28.5 },
+  // 廢水專區 (手搖 / Latte / 奶茶)
+  { cat: "廢水", name: "Matcha Latte 走甜 (12oz)", cal: 165, pro: 9, carb: 13, fat: 8.5 },
+  { cat: "廢水", name: "Matcha Latte 走甜 (16oz)", cal: 215, pro: 12, carb: 17, fat: 11 },
+  { cat: "廢水", name: "天仁茗茶 焙茶鮮奶 走甜 (中杯)", cal: 150, pro: 8, carb: 12, fat: 8 },
+  { cat: "廢水", name: "天仁茗茶 焙茶鮮奶 走甜 (大杯)", cal: 210, pro: 11, carb: 16, fat: 11 },
+  { cat: "廢水", name: "脫脂奶 Latte / 無糖豆漿", cal: 110, pro: 9, carb: 10, fat: 3 },
+  { cat: "廢水", name: "港式奶茶 / 鴛鴦 (走甜)", cal: 130, pro: 4, carb: 7, fat: 9.5 },
   // 譚仔專區
   { cat: "譚仔", name: "譚仔米線底 (1碗)", cal: 345, pro: 6, carb: 78, fat: 1 },
   { cat: "譚仔", name: "譚仔蒟蒻麵底 (1碗)", cal: 25, pro: 0.5, carb: 6, fat: 0 },
