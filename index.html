@@ -614,26 +614,27 @@
       </div>
       <div class="field">
         <label>體重 (kg)</label>
-        <input type="number" step="0.1" id="weightInput" value="78" onchange="saveProfile()">
+        <input type="number" step="0.1" id="weightInput" value="78.4" onchange="saveProfile()">
       </div>
       <div class="field">
         <label>年齡</label>
-        <input type="number" id="ageInput" value="28" onchange="saveProfile()">
+        <input type="number" id="ageInput" value="29" onchange="saveProfile()">
       </div>
       <div class="field">
         <label>日常活動量</label>
         <select id="activitySelect" onchange="saveProfile()">
           <option value="1.2">久坐少運動 (x1.2)</option>
-          <option value="1.3" selected>日常行路/輕微活動 (x1.3)</option>
-          <option value="1.375">每週運動 1-3 日 (x1.375)</option>
+          <option value="1.3">日常行路/輕微活動 (x1.3)</option>
+          <option value="1.375" selected>每週運動 1-3 日 (x1.375)</option>
           <option value="1.55">每週中度運動 3-5 日 (x1.55)</option>
         </select>
       </div>
       <div class="field">
         <label>每日減脂赤字</label>
         <select id="deficitSelect" onchange="saveProfile()">
-          <option value="300">-300 kcal (溫和保肌)</option>
-          <option value="400" selected>-400 kcal (標準減脂)</option>
+          <option value="200">-200 kcal (微赤字 Recomp)</option>
+          <option value="300" selected>-300 kcal (溫和保肌)</option>
+          <option value="400">-400 kcal (標準減脂)</option>
           <option value="500">-500 kcal (進取減脂)</option>
           <option value="0">0 kcal (維持體重)</option>
         </select>
@@ -812,7 +813,7 @@ function loadState() {
     try { return JSON.parse(saved); } catch (e) {}
   }
   const initial = {
-    profile: { height: 183, weight: 78, age: 29, activity: 1.375, deficit: 400 },
+    profile: { height: 183, weight: 78.4, age: 29, activity: 1.375, deficit: 300 },
     days: {
       "2026-12-07": {
         water: 500,
